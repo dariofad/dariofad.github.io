@@ -4,23 +4,23 @@ title = "Papers"
 
 {{ 
 publication(
+	title="SysComb: Fine-Grained Transparent System Call Filtering for Attack Surface Reduction",
+	authors="Matthew Rossi, Marco Abbadini, Michele Beretta, Dario Facchinetti, Stefano Paraboschi",
+	venue="Will be presented at the 25th ACNS",	
+	year="2027",
+	url="https://arxiv.org/pdf/2608.26871",
+    doi="https://doi.org/10.48550/arXiv.2608.26871"
+)
+}}
+
+{{ 
+publication(
 	title="Keymix: Protecting Large Resources from Key Exfiltration",
 	authors="Marco Abbadini, Michele Beretta, Sabrina De Capitani di Vimercati, Dario Facchinetti, Sara Foresti, Stefano Paraboschi, Matthew Rossi, Pierangela Samarati",
 	venue="12th NSS-SocialSec",
 	year="2026",
 	url="https://drive.google.com/file/d/1f28y_AYrlEQ739u5eqG3XNAvPdponqso/view?usp=drive_link",
 	doi="TBA"
-)
-}}
-
-{{ 
-publication(
-	title="SysComb: Fine-Grained Transparent System Call Filtering for Attack Surface Reduction",
-	authors="Matthew Rossi, Marco Abbadini, Michele Beretta, Dario Facchinetti, Stefano Paraboschi",
-	venue="arXiv",	
-	year="2026",
-	url="https://arxiv.org/pdf/2608.26871",
-    doi="https://doi.org/10.48550/arXiv.2608.26871"
 )
 }}
 
